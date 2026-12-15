@@ -1,3 +1,5 @@
+![Studio 概念图：开发工具，AI 工作流 · 游戏开发，桌面效率工具](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp)
+
 <h1 align="center">NKG Studio · NKG 工作室</h1>
 
 <p align="center"><strong>AI 工作流 · 游戏开发 · 桌面效率工具</strong></p>
