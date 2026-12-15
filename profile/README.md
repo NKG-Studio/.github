@@ -1,6 +1,6 @@
 ![NKG Studio 工具集：AI 节点编排、C# 游戏框架、逐帧动画、虚拟文件夹、大文本搜索和视频播放](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp?v=toolkit)
 
-<h1 align="center">NKG Studio · NKG 工作室</h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/nk.webp" width="36" align="middle" alt="" /> NKG Studio · NKG 工作室</h1>
 
 点击图标或项目名，查看功能、安装步骤和使用方法。
 
@@ -27,8 +27,8 @@
       <td>从视频中找出可循环的片段，抠图、逐帧精修并导出精灵图集。</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/NKG-Studio/nkg-resa"><img src="https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/resa.webp" alt="Resa" width="48" /></a></td>
-      <td><a href="https://github.com/NKG-Studio/nkg-resa"><strong>NKG Resa</strong></a> · 私有</td>
+      <td><a href="https://github.com/NKG-Studio/nkg-resa"><img src="https://raw.githubusercontent.com/NKG-Studio/nkg-resa/main/ui/logo.webp" alt="Resa" width="48" /></a></td>
+      <td><a href="https://github.com/NKG-Studio/nkg-resa"><strong>NKG Resa</strong></a></td>
       <td>在无限画布上整理图片、3D 模型和便签，支持 AI 按关键词检索本地素材。</td>
     </tr>
     <tr>
@@ -45,6 +45,11 @@
       <td><a href="https://github.com/NKG-Studio/nkg-video"><img src="https://raw.githubusercontent.com/NKG-Studio/nkg-video/main/assets/app-icon.png" alt="Video Player" width="48" /></a></td>
       <td><a href="https://github.com/NKG-Studio/nkg-video"><strong>NKG Video Player</strong></a></td>
       <td>分屏对照多路视频，逐帧查看动画，支持透明视频和 GPU 滤镜。</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/NKG-Studio/nkg-tv"><img src="https://raw.githubusercontent.com/NKG-Studio/nkg-tv/main/desktop/ui/icon.png" alt="NKG TV" width="48" /></a></td>
+      <td><a href="https://github.com/NKG-Studio/nkg-tv"><strong>NKG TV</strong></a></td>
+      <td>订阅和搜索片库，收藏影片，按上次进度继续播放。</td>
     </tr>
   </tbody>
 </table>
