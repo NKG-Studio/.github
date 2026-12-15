@@ -2,8 +2,7 @@
 
 <h1 align="center">NKG Studio · NKG 工作室</h1>
 
-<p align="center"><strong>AI 工作流 · 游戏开发 · 桌面效率工具</strong></p>
-<p align="center">从 Agent 流程编排、游戏运行时与动画素材制作，到视频预览、日常文件和大文本处理。<br />把开发中反复遇到的问题，做成可以直接使用和继续扩展的工具。</p>
+点击图标或项目名，查看功能、安装步骤和使用方法。
 
 ## 开源项目
 
@@ -44,13 +43,3 @@
     </tr>
   </tbody>
 </table>
-
-## 使用与参与
-
-安装方式、运行环境、当前支持范围和开发指南，以各项目 README 为准。遇到问题或有功能建议，欢迎在对应仓库提交 Issue；代码与文档改进欢迎通过 Pull Request 参与。
-
-<p align="center">
-  <a href="https://github.com/NKG-Studio?tab=repositories">浏览全部仓库</a> ·
-  <a href="https://github.com/wqaetly">作者主页</a> ·
-  <a href="https://www.lfzxb.top">技术博客</a>
-</p>
