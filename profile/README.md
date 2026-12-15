@@ -4,7 +4,7 @@
 
 点击图标或项目名，查看功能、安装步骤和使用方法。
 
-## 开源项目
+## 项目列表
 
 <table>
   <thead>
@@ -25,6 +25,11 @@
       <td><a href="https://github.com/NKG-Studio/nkg-ai-native-2d"><img src="https://raw.githubusercontent.com/NKG-Studio/nkg-ai-native-2d/main/docs/assets/nkg-icon-master.png" alt="FrameLoop" width="48" /></a></td>
       <td><a href="https://github.com/NKG-Studio/nkg-ai-native-2d"><strong>FrameLoop Studio</strong></a></td>
       <td>从视频中找出可循环的片段，抠图、逐帧精修并导出精灵图集。</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/NKG-Studio/nkg-resa"><img src="https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/resa.webp" alt="Resa" width="48" /></a></td>
+      <td><a href="https://github.com/NKG-Studio/nkg-resa"><strong>NKG Resa</strong></a> · 私有</td>
+      <td>在无限画布上整理图片、3D 模型和便签，支持 AI 按关键词检索本地素材。</td>
     </tr>
     <tr>
       <td><a href="https://github.com/NKG-Studio/nkg-folder"><img src="https://raw.githubusercontent.com/NKG-Studio/nkg-folder/main/assets/app-icon-master.png" alt="虚拟文件坞" width="48" /></a></td>
