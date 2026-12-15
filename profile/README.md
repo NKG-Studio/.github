@@ -1,4 +1,4 @@
-![NKG Studio 概念图：工作室里，开发者在编排节点、调试游戏场景，动画师在绘制逐帧动画](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp)
+![NKG Studio 工具集：AI 节点编排、C# 游戏框架、逐帧动画、虚拟文件夹、大文本搜索和视频播放](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp?v=toolkit)
 
 <h1 align="center">NKG Studio · NKG 工作室</h1>
 
