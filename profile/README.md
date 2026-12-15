@@ -1,4 +1,4 @@
-![Studio 概念图：开发工具，AI 工作流 · 游戏开发，桌面效率工具](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp)
+![NKG Studio 概念图：工作室里，开发者在编排节点、调试游戏场景，动画师在绘制逐帧动画](https://raw.githubusercontent.com/NKG-Studio/.github/main/profile/concept.webp)
 
 <h1 align="center">NKG Studio · NKG 工作室</h1>
 
